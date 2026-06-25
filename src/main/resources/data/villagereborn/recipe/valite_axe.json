@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": ["VV", "VS", " S"],
+  "key": { "V": "villagereborn:valite_ingot", "S": "minecraft:stick" },
+  "result": { "id": "villagereborn:valite_axe", "count": 1 }
+}

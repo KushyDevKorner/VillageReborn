@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "villagereborn:block/shop_block_top",
+    "front": "villagereborn:block/shop_block_front",
+    "side": "villagereborn:block/shop_block_side"
+  }
+}

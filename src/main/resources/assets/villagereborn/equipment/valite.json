@@ -1,0 +1,6 @@
+{
+  "layers": {
+    "humanoid": [{ "texture": "villagereborn:valite" }],
+    "humanoid_leggings": [{ "texture": "villagereborn:valite_leggings" }]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["NNN", "NNN", "NNN"],
+  "key": { "N": "villagereborn:valite_nugget" },
+  "result": { "id": "villagereborn:valite_ingot", "count": 1 }
+}

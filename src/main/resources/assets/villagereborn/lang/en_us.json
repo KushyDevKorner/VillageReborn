@@ -1,0 +1,42 @@
+{
+  "itemGroup.villagereborn.main": "VillageReborn",
+
+  "item.villagereborn.valite_coin": "Valite Coin",
+  "item.villagereborn.raw_valite": "Raw Valite",
+  "item.villagereborn.valite_ingot": "Valite Ingot",
+  "item.villagereborn.valite_nugget": "Valite Nugget",
+  "item.villagereborn.valite_sword": "Valite Sword",
+  "item.villagereborn.valite_pickaxe": "Valite Pickaxe",
+  "item.villagereborn.valite_axe": "Valite Axe",
+  "item.villagereborn.valite_shovel": "Valite Shovel",
+  "item.villagereborn.valite_hoe": "Valite Hoe",
+  "item.villagereborn.valite_helmet": "Valite Helmet",
+  "item.villagereborn.valite_chestplate": "Valite Chestplate",
+  "item.villagereborn.valite_leggings": "Valite Leggings",
+  "item.villagereborn.valite_boots": "Valite Boots",
+
+  "block.villagereborn.valite_ore": "Valite Ore",
+  "block.villagereborn.deepslate_valite_ore": "Deepslate Valite Ore",
+  "block.villagereborn.valite_block": "Block of Valite",
+  "block.villagereborn.shop_block": "Village Shop",
+
+  "villagereborn.shop.buy": "BUY",
+  "villagereborn.shop.not_enough_coins": "You need %s Valite Coins!",
+  "villagereborn.shop.purchased": "Purchased %s for %s coins.",
+
+  "villagereborn.villager.greeting.farmer": "Hello, %s! Fresh crops today?",
+  "villagereborn.villager.greeting.weaponsmith": "Fine blades, %s. The finest in the land!",
+  "villagereborn.villager.greeting.toolsmith": "Greetings, %s! Need quality tools?",
+  "villagereborn.villager.greeting.armorer": "Strong armor, %s — protection is key!",
+  "villagereborn.villager.greeting.librarian": "Knowledge is power, %s. Browse my tomes!",
+  "villagereborn.villager.greeting.cleric": "May the light guide you, %s.",
+  "villagereborn.villager.greeting.cartographer": "New maps, %s! Explore the unknown!",
+  "villagereborn.villager.greeting.leatherworker": "Fine leatherwork, %s. Crafted with care!",
+  "villagereborn.villager.greeting.butcher": "Fresh meat today, %s!",
+  "villagereborn.villager.greeting.fletcher": "Deadly arrows, %s. Aim true!",
+  "villagereborn.villager.greeting.mason": "Stonework masterpieces, %s!",
+  "villagereborn.villager.greeting.shepherd": "Wool and dyes, %s. Colourful wares!",
+  "villagereborn.villager.greeting.fisherman": "Freshly caught, %s. Cast your line!",
+  "villagereborn.villager.greeting.nitwit": "Hmm... %s.",
+  "villagereborn.villager.greeting.none": "Hello there, %s!"
+}

@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "combat",
+  "pattern": ["V V", "VVV", "VVV"],
+  "key": { "V": "villagereborn:valite_ingot" },
+  "result": { "id": "villagereborn:valite_chestplate", "count": 1 }
+}

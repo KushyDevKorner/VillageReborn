@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": ["villagereborn:valite_block"],
+  "result": { "id": "villagereborn:valite_ingot", "count": 9 }
+}

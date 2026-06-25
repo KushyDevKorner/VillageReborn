@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "villagereborn",
+  "version": "${version}",
+  "name": "VillageReborn",
+  "description": "Transforms Minecraft with smart villager NPCs, a Valite material tier, Shop Block economy, tree felling, vein mining, realistic mining physics, and enhanced world generation.",
+  "authors": [{ "name": "Kodari" }],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.kodarivr.villagereborn.VillageReborn"],
+    "client": ["com.kodarivr.villagereborn.VillageRebornClient"]
+  },
+  "mixins": ["villagereborn.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.2",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

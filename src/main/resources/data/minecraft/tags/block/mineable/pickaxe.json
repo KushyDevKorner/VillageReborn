@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "villagereborn:valite_ore",
+    "villagereborn:deepslate_valite_ore",
+    "villagereborn:valite_block",
+    "villagereborn:shop_block"
+  ]
+}

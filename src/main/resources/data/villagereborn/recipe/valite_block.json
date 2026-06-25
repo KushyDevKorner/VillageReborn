@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["VVV", "VVV", "VVV"],
+  "key": { "V": "villagereborn:valite_ingot" },
+  "result": { "id": "villagereborn:valite_block", "count": 1 }
+}
